@@ -1,0 +1,64 @@
+.contactContainer {
+  width: 60%;
+  display: grid;
+  grid-template-columns: 30% 58%;
+  gap: 120px;
+}
+
+.contactOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.contactOption {
+  background: var(--color-bg-variant);
+  padding: 1.2rem;
+  border-radius: 1.2rem;
+  text-align: center;
+  border: 1px solid transparent;
+  transition: var(--transition);
+}
+.contactOption:hover {
+  border-color: var(--color-bg-variant);
+  background: transparent;
+}
+.contactOption svg {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.contactOption a {
+  font-size: 0.7rem;
+  display: inline-block;
+  font-size: 0.8rem;
+}
+
+.contactContainer form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.contactContainer form input,
+.contactContainer form textarea {
+  width: 100%;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  background: transparent;
+  border: 2px solid var(--color-bg-variant);
+  resize: none;
+  color: white;
+  outline: none;
+}
+
+@media (max-width: 1024px) {
+  .contactContainer {
+    width: 70%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+}
+@media (max-width: 640px) {
+  .contactContainer {
+    width: 90%;
+  }
+}

@@ -1,0 +1,60 @@
+.Skills {
+  padding-top: 80px;
+}
+.containerSkills {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.containerSkills img {
+}
+.containerSkills .cardSkill {
+  width: 24%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid var(--color-bg-variant);
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.containerSkills .cardSkill .icon {
+  width: 65px;
+  height: 65px;
+  padding: 7px;
+  border-radius: 10px;
+  background: var(--color-bg-variant);
+}
+.containerSkills .cardSkill h4 {
+  font-size: 16px;
+}
+
+.containerSkills .cardSkill p {
+  font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+  .containerSkills .cardSkill {
+    width: 49%;
+  }
+}
+@media (max-width: 640px) {
+  .containerSkills .cardSkill {
+    width: 49%;
+  }
+  .containerSkills .cardSkill .icon {
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    border-radius: 10px;
+    background: var(--color-bg-variant);
+  }
+  .containerSkills .cardSkill h4 {
+    font-size: 13px;
+  }
+
+  .containerSkills .cardSkill p {
+    font-size: 10px;
+  }
+}
